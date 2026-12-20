@@ -11,7 +11,7 @@
 ![Dart](https://img.shields.io/badge/Dart_3.11-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Riverpod](https://img.shields.io/badge/Riverpod_3-6366F1?style=for-the-badge)
 ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Tests](https://img.shields.io/badge/Tests-1663_passing-22c55e?style=for-the-badge)
+![Tests](https://img.shields.io/badge/Tests-1751_passing-22c55e?style=for-the-badge)
 ![No Backend](https://img.shields.io/badge/No_Backend-6b7280?style=for-the-badge)
 
 <!-- Get the app -->
@@ -119,7 +119,7 @@ Public university events usually hand visitors a printed A3 map and hope for the
 | **QR Scanning** | `mobile_scanner`, camera requested only when the visitor taps "Scan" |
 | **Persistence** | `shared_preferences` only — passport stamps, favourites, saved plan, settings |
 | **Location** | `geolocator` (when-in-use only) + `sensors_plus` for the compass |
-| **Testing** | 209 test files, **1,663 passing tests** (`flutter_test`), zero backend to mock |
+| **Testing** | 217 test files, **1,751 passing tests** (`flutter_test`), zero backend to mock |
 
 ### Key Architectural Decisions
 
@@ -206,7 +206,7 @@ lib/
 docs/             Architecture, data provenance, release, security & audit notes
 assets/           Illustrated basemap, panorama images, branding, app icons
 ios/ · android/   Native platform projects
-test/             209 files — unit + widget tests (1,663 passing)
+test/             217 files — unit + widget tests (1,751 passing)
 ```
 
 > **Deep Dive:** [ARCHITECTURE.md](./ARCHITECTURE.md) — repository structure with rationale for every top-level directory.
@@ -248,7 +248,7 @@ Without a key, the app runs identically — the Directions screen just shows a c
 
 ```bash
 flutter analyze && flutter test
-# Static analysis, then the full 1,663-test suite
+# Static analysis, then the full 1,751-test suite
 ```
 
 Other useful commands: `flutter run -d chrome` (web), `flutter build apk --release` (Android), `flutter build ios --release` (iOS).

@@ -40,7 +40,8 @@ def linkify(text: str) -> str:
     emails and https URLs into anchors. Keeping quotes literal lets the drift
     test compare the rendered text against the ARB source verbatim."""
     out = html.escape(text, quote=False)
-    out = re.sub(r"(https?://[^\s)]+)", r'<a href="\1">\1</a>', out)
+    # The URL must not end in sentence punctuation ("…/privacy." is a 404).
+    out = re.sub(r"(https?://[^\s)]*[^\s).,;:!?])", r'<a href="\1">\1</a>', out)
     out = re.sub(r"(?<![\w.])([\w.+-]+@[\w.-]+\.\w+)", r'<a href="mailto:\1">\1</a>', out)
     return out
 
